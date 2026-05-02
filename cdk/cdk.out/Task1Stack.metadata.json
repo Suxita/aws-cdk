@@ -1,4 +1,17 @@
 {
+  "/Task1Stack": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
+    }
+  ],
   "/Task1Stack/cdkFirstBucket": [
     {
       "type": "aws:cdk:analytics:construct",
@@ -80,30 +93,90 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "CloudFrontURL"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/BucketName": [
     {
       "type": "aws:cdk:logicalId",
       "data": "BucketName"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/BootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:542 (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/CheckBootstrapVersion": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:542 (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/cdkFirstBucket/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "cdkFirstBucketCF42751F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     },
     {
       "type": "aws:cdk:analytics:mixin",
@@ -130,18 +203,54 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/distribution/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "distribution114A0A2A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Distribution2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/DeployWebsite/AwsCliLayer": [
@@ -259,6 +368,18 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C81C01536"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new BucketDeployment2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C/LogGroup": [
@@ -273,18 +394,56 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:542 (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/CDKMetadata/Condition": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:542 (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:5420)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:69597)",
+        "Kernel.invoke (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:54153)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/cdkFirstBucket/Policy/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "cdkFirstBucketPolicyE08ECDD1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     },
     {
       "type": "aws:cdk:analytics:mixin",
@@ -297,6 +456,18 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "cdkFirstBucketAutoDeleteObjectsCustomResourceD96327FF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/distribution/Origin1/S3OriginAccessControl": [
@@ -309,6 +480,18 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployWebsiteAwsCliLayer17DBC421"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new BucketDeployment2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/DeployWebsite/Asset1/AssetBucket": [
@@ -321,12 +504,36 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "DeployWebsiteCustomResourceD116527B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new BucketDeployment2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C/ServiceRole/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756CServiceRole89A01265"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new BucketDeployment2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C/ServiceRole/DefaultPolicy": [
@@ -385,12 +592,36 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756CLogGroup817B64E9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new BucketDeployment2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/distribution/Origin1/S3OriginAccessControl/Resource": [
     {
       "type": "aws:cdk:logicalId",
       "data": "distributionOrigin1S3OriginAccessControl947E5E4C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Distribution2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ],
   "/Task1Stack/DeployWebsite/AwsCliLayer/Code/AssetBucket": [
@@ -403,6 +634,20 @@
     {
       "type": "aws:cdk:logicalId",
       "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756CServiceRoleDefaultPolicy88902FDF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-kernel-YCoDSK\\node_modules\\aws-cdk-lib\\aws-s3-deployment\\lib\\bucket-deployment.js:1:71 in aws-cdk-lib...",
+        "Array.map (:)",
+        "...new BucketDeployment2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:61100)",
+        "Kernel.create (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:51863)",
+        "KernelHost.processRequest (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:212493)",
+        "KernelHost.run (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211548)",
+        "Immediate._onImmediate (C:\\Users\\suxita\\AppData\\Local\\Temp\\jsii-java-runtime8439553233719298757\\lib\\program.js:1:211592)",
+        "...node internals..."
+      ]
     }
   ]
 }
